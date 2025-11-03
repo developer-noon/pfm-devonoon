@@ -9,7 +9,8 @@ const Sidebar = ({ activeSection, setActiveSection }) => {
     { id: "income-tracker", label: "Income Tracker", icon: "💰" },
     { id: "expense-tracker", label: "Expense Tracker", icon: "🛒" },
     { id: "team-payments", label: "Team Payments", icon: "👥" },
-    { id: "yearly-summary", label: "Yearly Summary", icon: "📈" },
+    { id: "yearly-summary", label: "Analytics", icon: "📈" },
+    // { id: "work-hours", label: "Work Hours", icon: "⏰" }, // Add this line
   ];
 
   return (
